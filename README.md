@@ -16,5 +16,3 @@ The cleaned data is then explored through four visualisations, each saved as an 
 - **Analysis 4:** Seasonal satisfaction trend across the 12 months (line chart)
 - **Business value:** Helps identify which destinations need early planning, whether shorter or longer trips please customers more, and which months deliver the best or worst experience
 - **Tools:** Python, pandas, NumPy, Matplotlib and Seaborn, with an Excel source file
-
-The notebook was uploaded without saved outputs, so the figures above come from profiling the Excel file directly. The correlation is from the raw data before cleaning and may shift slightly after imputation.
