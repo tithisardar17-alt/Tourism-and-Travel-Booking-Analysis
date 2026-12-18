@@ -1,5 +1,3 @@
-I'll start by reading both uploaded files to understand the project.
-
 ## Project Description
 
 This project is an exploratory data analysis (EDA) of a travel agency's booking records, built in Python (pandas, NumPy, Matplotlib, Seaborn). The dataset holds 2,000 bookings across eight fields: Booking ID, travel month, destination type (Heritage, Religious, Beach, Hill Station, Adventure), booking channel (Walk-in, Agent, Website, Mobile App), package tier (Budget or Standard), customer feedback score, advance booking days and trip duration. The raw data has quality problems, including 100 duplicate rows and roughly 10% missing values in several columns. The notebook removes the duplicates and fills the gaps, using the median for numeric columns and the mode for categorical ones.
